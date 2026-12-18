@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Shriyashi project orbit</title>
+  <desc id="desc">A sage-green orbit sphere showing Shriyashi's featured projects.</desc>
+  <defs>
+    <radialGradient id="sphere" cx="35%" cy="25%"><stop stop-color="#f8f1df"/><stop offset=".55" stop-color="#b8c9ae"/><stop offset="1" stop-color="#71856a"/></radialGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#52604d" flood-opacity=".22"/></filter>
+  </defs>
+  <rect width="900" height="520" rx="28" fill="#fff8ea"/>
+  <g fill="none" stroke="#a8b89a" stroke-width="2" opacity=".7">
+    <ellipse cx="450" cy="260" rx="330" ry="100"/>
+    <ellipse cx="450" cy="260" rx="330" ry="100" transform="rotate(55 450 260)"/>
+    <ellipse cx="450" cy="260" rx="330" ry="100" transform="rotate(-55 450 260)"/>
+  </g>
+  <circle cx="450" cy="260" r="110" fill="url(#sphere)" filter="url(#shadow)"/>
+  <text x="450" y="250" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#52604d">SHRIYASHI</text>
+  <text x="450" y="282" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" letter-spacing="3" fill="#71856a">PROJECT ORBIT</text>
+  <g font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">
+    <animateTransform attributeName="transform" type="rotate" from="0 450 260" to="360 450 260" dur="32s" repeatCount="indefinite"/>
+    <g fill="#71856a"><circle cx="125" cy="260" r="43"/><text x="125" y="256" fill="#fff8ea">DevTrack</text><text x="125" y="275" font-size="10" fill="#fff8ea">DSA</text></g>
+    <g fill="#a8b89a"><circle cx="775" cy="260" r="43"/><text x="775" y="256" fill="#52604d">Campus Cart</text><text x="775" y="275" font-size="10" fill="#52604d">FULL STACK</text></g>
+    <g fill="#d9c9a9"><circle cx="290" cy="90" r="43"/><text x="290" y="86" fill="#52604d">AI Dashboard</text><text x="290" y="105" font-size="10" fill="#52604d">AI</text></g>
+    <g fill="#c7d5bc"><circle cx="610" cy="90" r="43"/><text x="610" y="86" fill="#52604d">Scoreboard</text><text x="610" y="105" font-size="10" fill="#52604d">ANALYTICS</text></g>
+    <g fill="#e8ddc7"><circle cx="290" cy="430" r="43"/><text x="290" y="426" fill="#52604d">Resume Builder</text><text x="290" y="445" font-size="10" fill="#52604d">WEB</text></g>
+    <g fill="#d0ddc7"><circle cx="610" cy="430" r="43"/><text x="610" y="426" fill="#52604d">Weather Apps</text><text x="610" y="445" font-size="10" fill="#52604d">PYTHON</text></g>
+  </g>
+  <g opacity=".7" fill="#71856a"><circle cx="160" cy="110" r="4"/><circle cx="740" cy="400" r="4"/><circle cx="760" cy="120" r="4"/><circle cx="140" cy="400" r="4"/></g>
+</svg>

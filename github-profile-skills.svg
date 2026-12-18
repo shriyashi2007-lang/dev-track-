@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" role="img" aria-labelledby="title desc">
+  <title id="title">Shriyashi's technical skills</title>
+  <desc id="desc">A horizontally moving skills ticker featuring Python, JavaScript, React, SQL, FastAPI, Tableau, Excel, and GitHub.</desc>
+  <rect width="1200" height="110" rx="18" fill="#FFF8EA"/>
+  <path d="M0 14h1200M0 96h1200" stroke="#ead5dc"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#71856A">
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="22s" repeatCount="indefinite"/>
+      <text x="25" y="66">PYTHON</text><circle cx="155" cy="57" r="4" fill="#A8B89A"/>
+      <text x="190" y="66">JAVASCRIPT</text><circle cx="365" cy="57" r="4" fill="#A8B89A"/>
+      <text x="400" y="66">REACT</text><circle cx="505" cy="57" r="4" fill="#A8B89A"/>
+      <text x="540" y="66">TYPESCRIPT</text><circle cx="720" cy="57" r="4" fill="#A8B89A"/>
+      <text x="755" y="66">SQL</text><circle cx="850" cy="57" r="4" fill="#A8B89A"/>
+      <text x="885" y="66">FASTAPI</text><circle cx="1035" cy="57" r="4" fill="#A8B89A"/>
+      <text x="1070" y="66">TABLEAU</text>
+      <text x="1225" y="66">PYTHON</text><circle cx="1355" cy="57" r="4" fill="#A8B89A"/>
+      <text x="1390" y="66">JAVASCRIPT</text><circle cx="1565" cy="57" r="4" fill="#A8B89A"/>
+      <text x="1600" y="66">REACT</text><circle cx="1705" cy="57" r="4" fill="#A8B89A"/>
+      <text x="1740" y="66">TYPESCRIPT</text><circle cx="1920" cy="57" r="4" fill="#A8B89A"/>
+      <text x="1955" y="66">SQL</text><circle cx="2050" cy="57" r="4" fill="#A8B89A"/>
+      <text x="2085" y="66">FASTAPI</text><circle cx="2235" cy="57" r="4" fill="#A8B89A"/>
+      <text x="2270" y="66">TABLEAU</text>
+    </g>
+  </g>
+</svg>
